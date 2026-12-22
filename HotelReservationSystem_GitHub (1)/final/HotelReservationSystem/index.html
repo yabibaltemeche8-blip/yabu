@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive Sheraton Addis hotel reservation demo.">
+  <title>Sheraton Addis | Hotel Reservation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">S</span>
+        <span><strong>SHERATON</strong><small>ADDIS</small></span>
+      </a>
+      <div class="side-caption">MAIN MENU</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home"><span>⌂</span> Dashboard</a>
+        <a class="nav-link" href="#rooms"><span>▣</span> Rooms</a>
+        <a class="nav-link" href="#services"><span>✦</span> Services</a>
+        <a class="nav-link" href="#bookings"><span>▤</span> My reservations</a>
+        <a class="nav-link" href="#about"><span>ⓘ</span> About hotel</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span>Need help?</span><strong>Contact our team</strong><a href="mailto:reservations@example.com">Send a message ↗</a></div>
+        <small>© 2026 Sheraton Addis demo</small>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        <div><span class="eyebrow">HOTEL & CONFERENCE CENTER</span><strong class="top-title">Your stay, beautifully arranged.</strong></div>
+        <div class="guest-pill"><span class="avatar">G</span><span>Welcome, Guest</span></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="hero-tag">WELCOME TO ADDIS ABABA</span>
+          <h1>Comfort meets<br><em>Ethiopian hospitality.</em></h1>
+          <p>Discover a relaxing stay in the heart of the city.</p>
+          <a class="gold-button" href="#booking-form">Book your stay <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> A memorable stay starts here</div>
+      </section>
+
+      <section class="stats-grid" aria-label="Hotel highlights">
+        <article class="stat-card"><span class="stat-icon">▣</span><div><strong>120+</strong><small>Guest rooms</small></div></article>
+        <article class="stat-card"><span class="stat-icon">★</span><div><strong>Premium</strong><small>Guest experience</small></div></article>
+        <article class="stat-card"><span class="stat-icon">♧</span><div><strong>10K+</strong><small>Happy guests</small></div></article>
+        <article class="stat-card"><span class="stat-icon">⌖</span><div><strong>Addis Ababa</strong><small>Ethiopia</small></div></article>
+      </section>
+
+      <section class="content-grid">
+        <div class="section-panel rooms-panel" id="rooms">
+          <div class="section-heading"><div><span class="eyebrow">FIND YOUR SPACE</span><h2>Featured rooms</h2></div><a href="#rooms-list" class="text-link">Explore rooms ↗</a></div>
+          <div class="room-grid" id="rooms-list">
+            <article class="room-card">
+              <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Bright deluxe hotel bedroom">
+              <div class="room-info"><div class="room-title-line"><h3>Deluxe Room</h3><span class="room-badge">Popular</span></div><p>Elegant comfort with a city view.</p><div class="room-bottom"><strong>$120 <small>/ night</small></strong><button class="small-book" data-room="Deluxe Room">Book now</button></div></div>
+            </article>
+            <article class="room-card">
+              <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85" alt="Luxury hotel suite with sitting area">
+              <div class="room-info"><div class="room-title-line"><h3>Executive Suite</h3></div><p>Extra space for work and relaxation.</p><div class="room-bottom"><strong>$200 <small>/ night</small></strong><button class="small-book" data-room="Executive Suite">Book now</button></div></div>
+            </article>
+            <article class="room-card">
+              <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=85" alt="Comfortable spacious family accommodation">
+              <div class="room-info"><div class="room-title-line"><h3>Family Room</h3></div><p>Space to enjoy time together.</p><div class="room-bottom"><strong>$150 <small>/ night</small></strong><button class="small-book" data-room="Family Room">Book now</button></div></div>
+            </article>
+          </div>
+        </div>
+
+        <section class="section-panel booking-panel" id="booking-form">
+          <div class="section-heading"><div><span class="eyebrow">PLAN YOUR VISIT</span><h2>Make a reservation</h2></div><span class="calendar-icon">▦</span></div>
+          <form id="reservationForm">
+            <label>Check-in date<input type="date" id="checkin" required></label>
+            <label>Check-out date<input type="date" id="checkout" required></label>
+            <div class="form-row">
+              <label>Guests<select id="guests"><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option></select></label>
+              <label>Room type<select id="roomType"><option>Deluxe Room</option><option>Executive Suite</option><option>Family Room</option></select></label>
+            </div>
+            <label>Full name<input type="text" id="fullName" placeholder="Enter your full name" autocomplete="name" required minlength="2"></label>
+            <label>Phone number<input type="tel" id="phone" placeholder="+251 9XX XXX XXX" autocomplete="tel" required pattern="[+0-9()\\s-]{7,20}" title="Enter a valid phone number using digits, spaces, +, - or parentheses."></label>
+            <label>Address<input type="text" id="address" placeholder="City, area or street address" autocomplete="street-address" required minlength="3"></label>
+            <label>Your email<input type="email" id="email" placeholder="name@example.com" autocomplete="email" required></label>
+            <button class="submit-button" type="submit">Check availability <span>→</span></button>
+            <p class="form-note">Demo project: your reservation is saved in this browser only.</p>
+          </form>
+        </section>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-heading"><div><span class="eyebrow">MORE TO ENJOY</span><h2>Hotel services</h2></div></div>
+        <div class="service-grid">
+          <article class="service-card"><span>♨</span><div><h3>Wellness & spa</h3><p>Take time to relax and recharge.</p></div></article>
+          <article class="service-card"><span>♨</span><div><h3>Dining</h3><p>Enjoy local and international cuisine.</p></div></article>
+          <article class="service-card"><span>▤</span><div><h3>Meetings & events</h3><p>Flexible spaces for your gatherings.</p></div></article>
+        </div>
+      </section>
+
+      <section class="section-panel reservations-panel" id="bookings">
+        <div class="section-heading"><div><span class="eyebrow">YOUR TRAVEL PLAN</span><h2>Recent reservations</h2></div><span class="saved-count" id="savedCount">0 bookings</span></div>
+        <div id="bookingList" class="booking-list"><div class="empty-state">Your saved reservations will appear here.</div></div>
+      </section>
+
+      <footer id="about"><div class="footer-brand"><span class="brand-mark">S</span><strong>SHERATON ADDIS</strong></div><span>Hotel reservation interface demonstration · 2026</span><a href="#home">Back to top ↑</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
